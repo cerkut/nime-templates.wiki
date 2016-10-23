@@ -6,7 +6,7 @@ Currently the basis is mostly working, but tables and Word formatting are proble
   Check [[https://github.com/jgm/pandoc/issues/1023]] 
 
 * Full page figures
-  Probably we'll need a pandoc filter: http://tex.stackexchange.com/questions/318029/full-width-figures-with-pandoc
+  Probably we'll need a pandoc filter: [[http://tex.stackexchange.com/questions/318029/full-width-figures-with-pandoc]]
 
 * Word formatting:
   NIME has an old .doc template, not compatible with pandoc's =--reference-docx= switch. We could make a .docx, allowing power users to convert plain docs (or their CHI submissions) to NIME format with ease. 
