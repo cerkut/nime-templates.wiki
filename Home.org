@@ -3,7 +3,7 @@ Welcome to the nime-templates wiki!
 Currently the basis is mostly working, but tables and Word formatting are problematic.
 
 * Tables
-  Check https://github.com/jgm/pandoc/issues/1023 
+  Check [[https://github.com/jgm/pandoc/issues/1023]] 
 
 * Full page figures
   Probably we'll need a pandoc filter: http://tex.stackexchange.com/questions/318029/full-width-figures-with-pandoc
